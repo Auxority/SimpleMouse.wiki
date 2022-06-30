@@ -42,7 +42,8 @@ end)
 </details>
 
 ## Detecting mouse movement using the middle mouse button as a toggle
-https://user-images.githubusercontent.com/35202343/176704924-cfe1f3e2-3e86-4e31-acad-1a66cabfc097.mp4
+
+https://user-images.githubusercontent.com/35202343/176738559-42c213de-59d5-4bb0-b53e-67ca548452df.mp4
 
 <details>
   <summary>The code to achieve the result shown in the video</summary>
